@@ -161,6 +161,22 @@ body {
     display: none;
 }
 
+.page-section {
+    width: min(960px, calc(100% - 32px));
+    margin: 48px auto;
+    scroll-margin-top: 24px;
+    color: var(--text-color);
+}
+
+.page-section h2 {
+    margin: 0 0 8px;
+    font-size: clamp(24px, 4vw, 36px);
+}
+
+.page-section p {
+    margin: 0;
+}
+
 @media (min-width: 600px) {
     .my-works:has(.works-gallery img) .frame {
         display: none;
